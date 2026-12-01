@@ -4,14 +4,24 @@
   <meta charset="UTF-8">
   <title>Тип кожи в промпте — 05</title>
   <link rel="stylesheet" href="style.css">
+  <style>
+    .full { position:absolute; inset:0; background:#3a3633; }
+    .full img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:50% 50%; }
+    .full .hn { position:absolute; left:0; right:0; top:46%; text-align:center; font-size:18px; color:rgba(255,247,230,.45); }
+    .shade { position:absolute; inset:0; background:linear-gradient(180deg, rgba(13,13,13,.62) 0%, rgba(13,13,13,0) 24%, rgba(13,13,13,0) 56%, rgba(13,13,13,.86) 100%); }
+    .pr { position:absolute; left:86px; right:86px; bottom:86px; font-size:17px; line-height:1.46; color:rgba(255,247,230,.78); }
+    .pr .sk { color:#fff7e6; background:rgba(147,4,0,.75); padding:1px 4px; -webkit-box-decoration-break:clone; box-decoration-break:clone; }
+  </style>
 </head>
 <body>
-  <div class="slide cream">
-    <div class="abs micro rd" style="left:86px;top:170px">[02] промпт · кожа с несовершенствами</div>
-    <div class="abs" style="left:86px;top:230px;width:908px;font-size:31px;line-height:1.48">A close-up portrait photograph of a woman in her thirties, front view, head and shoulders, an embarrassed shy expression, a small crooked half-smile with lips closed, eyes glancing slightly down and to the side, eyebrows raised at the inner corners, head tilted slightly, cheeks lightly flushed, short dark hair, a plain grey backdrop, direct on-camera flash, neutral white balance, 85mm lens, f/5.6, razor-sharp detail, shot on medium format color film, <span class="rd">natural skin with imperfections, redness around the nose and cheeks, uneven skin tone, a few small blemishes, enlarged pores on the nose, tiny broken capillaries on the cheeks, a small dry patch, visible pores, fine wrinkles, peach fuzz, no retouching</span></div>
-    <div class="abs mrow" style="left:86px;top:1230px;width:908px"><span class="rd">красным — часть про кожу</span><span>остальное — общая основа кадра</span></div>
-    <div class="hd"><img src="../../assets/logo_black.png" alt="promptica"></div>
-    <div class="mt">промпты · тип кожи<br>05 / 08</div>
+  <div class="slide ">
+    <div class="full"><div class="hn">фото: холодная кожа после мороза</div><img src="img/05-a.jpg" alt="" onerror="this.remove()"></div>
+    <div class="shade"></div>
+    <div class="abs micro" style="left:86px;top:160px;color:#fff7e6;opacity:.85">[04] тип кожи</div>
+    <div class="abs light" data-opt="0" style="left:86px;top:196px;width:908px;font-size:64px;line-height:1.02;color:#fff7e6;text-shadow:0 2px 24px rgba(0,0,0,.35)">Холодная кожа после мороза</div>
+    <div class="pr">[промпт: общая основа кадра] <span class="sk">[промпт: часть про кожу после мороза]</span></div>
+    <div class="hd"><img src="../../assets/logo_cream.png" alt="promptica"></div>
+    <div class="mt" style="color:#fff7e6">промпты · тип кожи<br>05 / 06</div>
     <svg class="grain"><filter id="g"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="3" seed="5" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter><rect width="100%" height="100%" filter="url(#g)"/></svg>
   </div>
 <script>

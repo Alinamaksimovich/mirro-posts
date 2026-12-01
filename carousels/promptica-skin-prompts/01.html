@@ -4,16 +4,24 @@
   <meta charset="UTF-8">
   <title>Тип кожи в промпте — 01</title>
   <link rel="stylesheet" href="style.css">
+  <style>
+    .full { position:absolute; inset:0; background:#3a3633; }
+    .full img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:50% 50%; }
+    .full .hn { position:absolute; left:0; right:0; top:46%; text-align:center; font-size:18px; color:rgba(255,247,230,.45); }
+    .shade { position:absolute; inset:0; background:linear-gradient(180deg, rgba(13,13,13,.62) 0%, rgba(13,13,13,0) 24%, rgba(13,13,13,0) 56%, rgba(13,13,13,.86) 100%); }
+    .pr { position:absolute; left:86px; right:86px; bottom:86px; font-size:17px; line-height:1.46; color:rgba(255,247,230,.78); }
+    .pr .sk { color:#fff7e6; background:rgba(147,4,0,.75); padding:1px 4px; -webkit-box-decoration-break:clone; box-decoration-break:clone; }
+  </style>
 </head>
 <body>
   <div class="slide ">
-    <div class="abs" style="left:0;top:0;width:1080px;height:640px;background:#fff7e6"></div>
-    <div class="ph" style="left:0px;top:640px;width:1080px;height:710px"><div class="hn">фото на обложку</div><img src="img/01-a.jpg" alt="" style="object-position:50% 45%" onerror="this.remove()"></div>
-    <div class="abs thin" data-fit="908" style="left:86px;top:170px;line-height:.95">Тип кожи в промпте</div>
-    <div class="abs it" style="left:86px;top:330px;font-size:50px;line-height:1.1">что получится на выходе</div>
-    <div class="abs mrow" style="left:86px;top:580px;width:908px"><span>промпт → результат</span><span>листай →</span></div>
-    <div class="hd"><img src="../../assets/logo_black.png" alt="promptica"></div>
-    <div class="mt">промпты · тип кожи<br>01 / 08</div>
+    <div class="full"><div class="hn">фото обложки</div><img src="img/00-cover.jpg" alt="" onerror="this.remove()"></div>
+    <div class="shade"></div>
+    <div class="abs thin" data-fit="908" style="left:86px;top:800px;color:#fff7e6;line-height:.95">Тип кожи в промпте</div>
+    <div class="abs it" style="left:86px;top:930px;font-size:52px;line-height:1.1;color:#fff7e6">что получится на выходе</div>
+    <div class="abs mrow" style="left:86px;bottom:86px;width:908px;color:#fff7e6"><span>4 типа кожи · промпт под каждым</span><span>листай →</span></div>
+    <div class="hd"><img src="../../assets/logo_cream.png" alt="promptica"></div>
+    <div class="mt" style="color:#fff7e6">промпты · тип кожи<br>01 / 06</div>
     <svg class="grain"><filter id="g"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="3" seed="1" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter><rect width="100%" height="100%" filter="url(#g)"/></svg>
   </div>
 <script>
