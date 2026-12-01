@@ -26,6 +26,12 @@
       "photo": "05-a.jpg",
       "prompt_base": "[промпт: общая основа кадра]",
       "prompt_skin": "[промпт: часть про кожу после мороза]"
+    },
+    {
+      "name": "Возрастная кожа",
+      "photo": "06-a.jpg",
+      "prompt_base": "A close-up portrait photograph of a woman in her thirties, front view, head and shoulders, an exhausted apathetic expression, heavy half-closed eyelids, eyes with a dull unfocused gaze, eyebrows slightly drawn together and drooping at the outer corners, lips slightly parted and slack, the corners of the mouth pulled down, short dark hair, a plain grey backdrop, direct on-camera flash, neutral white balance, 85mm lens, f/5.6, razor-sharp detail, shot on medium format color film,",
+      "prompt_skin": "pale sickly skin with a grey-yellow undertone, dull matte surface, dark circles under the eyes, faint bluish veins at the temples, dry flaky patches at the corners of the mouth, chapped pale lips, visible pores, fine wrinkles, peach fuzz"
     }
   ]
 }
