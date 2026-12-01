@@ -44,7 +44,7 @@ def page(n, body, cls='', light=True):
 def full(fn, hint): return f'    <div class="full"><div class="hn">{hint}</div><img src="img/{fn}" alt="" onerror="this.remove()"></div>\n    <div class="shade"></div>'
 # 1 — обложка: фото на весь слайд + заголовок, внизу «промпт-блоки»
 page(1, f'''{full(data['cover'], 'фото обложки')}
-    <div class="abs light" data-opt="0" style="left:86px;top:690px;width:908px;font-size:104px;line-height:.98;color:#fff7e6;letter-spacing:-0.03em;text-shadow:0 2px 30px rgba(0,0,0,.35)">{data['title']}</div>
+    <div class="abs light" data-opt="0" style="left:86px;top:910px;width:908px;font-size:104px;line-height:.98;color:#fff7e6;letter-spacing:-0.03em;text-shadow:0 2px 30px rgba(0,0,0,.35)">{data['title']}</div>
     <div class="abs" style="left:86px;bottom:86px;background:#fff7e6;color:#0D0D0D;border-radius:40px;padding:16px 34px 18px;font-size:30px;letter-spacing:.01em">промпт-блоки</div>
     <div class="abs mrow" style="right:86px;bottom:104px;color:#fff7e6"><span>листай →</span></div>''')
 # слайды типов кожи
