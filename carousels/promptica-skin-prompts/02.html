@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Тип кожи в промпте — 02</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="slide ">
+    <div class="ph" style="left:0px;top:0px;width:540px;height:1350px"><div class="hn">фото</div><img src="img/01-a.jpg" alt="" style="object-position:50% 45%" onerror="this.remove()"></div>
+    <div class="abs micro rd" style="left:600px;top:260px">[01] тип кожи</div>
+    <div class="abs light" data-opt="0" style="left:600px;top:300px;width:420px;font-size:60px;line-height:1.02">Возрастная кожа</div>
+    <div class="abs it" style="left:600px;top:520px;width:400px;font-size:30px;line-height:1.25">что получится</div>
+    <div class="abs" style="left:600px;top:575px;width:394px;font-size:23px;line-height:1.42">Нейросеть рисует усталую, матовую кожу: серо-жёлтый подтон, тёмные круги под глазами, видимые поры, тонкие морщины и пушок.</div>
+    <div class="abs" style="left:600px;top:850px;width:400px"><span style="display:inline-block;border:1px solid rgba(13,13,13,.28);border-radius:30px;padding:8px 18px;margin:0 8px 10px 0;font-size:19px">серо-жёлтый подтон</span><span style="display:inline-block;border:1px solid rgba(13,13,13,.28);border-radius:30px;padding:8px 18px;margin:0 8px 10px 0;font-size:19px">матовая поверхность</span><span style="display:inline-block;border:1px solid rgba(13,13,13,.28);border-radius:30px;padding:8px 18px;margin:0 8px 10px 0;font-size:19px">тёмные круги</span><span style="display:inline-block;border:1px solid rgba(13,13,13,.28);border-radius:30px;padding:8px 18px;margin:0 8px 10px 0;font-size:19px">сухие участки</span><span style="display:inline-block;border:1px solid rgba(13,13,13,.28);border-radius:30px;padding:8px 18px;margin:0 8px 10px 0;font-size:19px">видимые поры</span><span style="display:inline-block;border:1px solid rgba(13,13,13,.28);border-radius:30px;padding:8px 18px;margin:0 8px 10px 0;font-size:19px">тонкие морщины</span></div>
+    <div class="hd"><img src="../../assets/logo_cream.png" alt="promptica"></div>
+    <div class="mt">промпты · тип кожи<br>02 / 06</div>
+    <svg class="grain"><filter id="g"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="3" seed="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter><rect width="100%" height="100%" filter="url(#g)"/></svg>
+  </div>
+<script>
+Promise.all([document.fonts.load("200 100px 'Vela'"), document.fonts.load("20px 'Helios Ext'"), document.fonts.load("italic 30px 'Playfair'"), document.fonts.ready]).then(() => {
+  document.querySelectorAll('[data-fit]').forEach(el => { el.style.fontSize = '100px'; el.style.fontSize = (100 * parseFloat(el.dataset.fit) / el.getBoundingClientRect().width) + 'px'; });
+  const ctx = document.createElement('canvas').getContext('2d');
+  document.querySelectorAll('[data-fit],.thin,.light').forEach(el => { if (el.dataset.opt === '0') return; const cs = getComputedStyle(el); ctx.font = cs.fontWeight + ' ' + cs.fontSize + ' ' + cs.fontFamily; const m = ctx.measureText((el.textContent.trim()[0] || 'A')); el.style.marginLeft = m.actualBoundingBoxLeft + 'px'; });
+});
+</script>
+</body>
+</html>

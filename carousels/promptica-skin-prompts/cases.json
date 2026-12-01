@@ -1,0 +1,38 @@
+{
+  "title": "Тип кожи в промпте",
+  "subtitle": "что получится на выходе",
+  "cases": [
+    {
+      "name": "Возрастная кожа",
+      "photo": "01-a.jpg",
+      "pos": "50% 45%",
+      "result": "Нейросеть рисует усталую, матовую кожу: серо-жёлтый подтон, тёмные круги под глазами, видимые поры, тонкие морщины и пушок.",
+      "chips": [
+        "серо-жёлтый подтон",
+        "матовая поверхность",
+        "тёмные круги",
+        "сухие участки",
+        "видимые поры",
+        "тонкие морщины"
+      ],
+      "prompt_base": "A close-up portrait photograph of a woman in her thirties, front view, head and shoulders, an exhausted apathetic expression, heavy half-closed eyelids, eyes with a dull unfocused gaze, eyebrows slightly drawn together and drooping at the outer corners, lips slightly parted and slack, the corners of the mouth pulled down, short dark hair, a plain grey backdrop, direct on-camera flash, neutral white balance, 85mm lens, f/5.6, razor-sharp detail, shot on medium format color film,",
+      "prompt_skin": "pale sickly skin with a grey-yellow undertone, dull matte surface, dark circles under the eyes, faint bluish veins at the temples, dry flaky patches at the corners of the mouth, chapped pale lips, visible pores, fine wrinkles, peach fuzz"
+    },
+    {
+      "name": "Кожа с несовершенствами",
+      "photo": "02-a.jpg",
+      "pos": "50% 45%",
+      "result": "Нейросеть рисует живую, неидеальную кожу: покраснения вокруг носа и щёк, неровный тон, мелкие высыпания, расширенные поры и тонкие капилляры. Без ретуши.",
+      "chips": [
+        "покраснения",
+        "неровный тон",
+        "мелкие высыпания",
+        "расширенные поры",
+        "капилляры на щеках",
+        "сухой участок"
+      ],
+      "prompt_base": "A close-up portrait photograph of a woman in her thirties, front view, head and shoulders, an embarrassed shy expression, a small crooked half-smile with lips closed, eyes glancing slightly down and to the side, eyebrows raised at the inner corners, head tilted slightly, cheeks lightly flushed, short dark hair, a plain grey backdrop, direct on-camera flash, neutral white balance, 85mm lens, f/5.6, razor-sharp detail, shot on medium format color film,",
+      "prompt_skin": "natural skin with imperfections, redness around the nose and cheeks, uneven skin tone, a few small blemishes, enlarged pores on the nose, tiny broken capillaries on the cheeks, a small dry patch, visible pores, fine wrinkles, peach fuzz, no retouching"
+    }
+  ]
+}
