@@ -47,7 +47,7 @@ for i, c in enumerate(cases, start=1):
     chips = ''.join(f'<span style="display:inline-block;border:1px solid rgba(13,13,13,.28);border-radius:30px;padding:8px 18px;margin:0 8px 10px 0;font-size:19px">{t}</span>' for t in c['chips'])
     page(n, f'''{ph(0,0,540,1350,'фото',c['photo'],c.get('pos','50% 45%'))}
     <div class="abs micro rd" style="left:600px;top:260px">[{i:02d}] тип кожи</div>
-    <div class="abs light" data-opt="0" style="left:600px;top:300px;width:420px;font-size:60px;line-height:1.02">{c['name']}</div>
+    <div class="abs light" data-opt="0" style="left:600px;top:300px;width:420px;font-size:48px;line-height:1.05">{c["name"]}</div>
     <div class="abs it" style="left:600px;top:520px;width:400px;font-size:30px;line-height:1.25">что получится</div>
     <div class="abs" style="left:600px;top:575px;width:394px;font-size:23px;line-height:1.42">{c['result']}</div>
     <div class="abs" style="left:600px;top:850px;width:400px">{chips}</div>''', '', 'logo_cream.png')
