@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Тип кожи в промпте — 07</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="slide cream">
+    <div class="abs micro rd" style="left:86px;top:170px">[03] промпт · болезненная кожа</div>
+    <div class="abs" style="left:86px;top:230px;width:908px;font-size:31px;line-height:1.48">A close-up portrait photograph of a woman in her thirties, front view, head and shoulders, an exhausted apathetic expression, heavy half-closed eyelids, eyes with a dull unfocused gaze, eyebrows slightly drawn together and drooping at the outer corners, lips slightly parted and slack, the corners of the mouth pulled down, short dark hair, a plain grey backdrop, direct on-camera flash, neutral white balance, 85mm lens, f/5.6, razor-sharp detail, shot on medium format color film, <span class="rd">irritated bloodshot eyes with red inflamed rims, swollen puffy eyelids, tiny red veins across the whites of the eyes, watery glistening eyes with tears pooling along the lower lid, deep dark purple-blue shadows under the eyes like bruises, sunken hollows beneath the eyes, pale sickly skin with a grey-yellow undertone, dull matte surface, faint bluish veins at the temples, dry flaky patches at the corners of the mouth, chapped pale lips, visible pores, fine wrinkles, peach fuzz</span></div>
+    <div class="abs mrow" style="left:86px;top:1230px;width:908px"><span class="rd">красным — часть про кожу</span><span>остальное — общая основа кадра</span></div>
+    <div class="hd"><img src="../../assets/logo_black.png" alt="promptica"></div>
+    <div class="mt">промпты · тип кожи<br>07 / 08</div>
+    <svg class="grain"><filter id="g"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="3" seed="7" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter><rect width="100%" height="100%" filter="url(#g)"/></svg>
+  </div>
+<script>
+Promise.all([document.fonts.load("200 100px 'Vela'"), document.fonts.load("20px 'Helios Ext'"), document.fonts.load("italic 30px 'Playfair'"), document.fonts.ready]).then(() => {
+  document.querySelectorAll('[data-fit]').forEach(el => { el.style.fontSize = '100px'; el.style.fontSize = (100 * parseFloat(el.dataset.fit) / el.getBoundingClientRect().width) + 'px'; });
+  const ctx = document.createElement('canvas').getContext('2d');
+  document.querySelectorAll('[data-fit],.thin,.light').forEach(el => { if (el.dataset.opt === '0') return; const cs = getComputedStyle(el); ctx.font = cs.fontWeight + ' ' + cs.fontSize + ' ' + cs.fontFamily; const m = ctx.measureText((el.textContent.trim()[0] || 'A')); el.style.marginLeft = m.actualBoundingBoxLeft + 'px'; });
+});
+</script>
+</body>
+</html>

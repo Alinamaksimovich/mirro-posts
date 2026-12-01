@@ -33,6 +33,22 @@
       ],
       "prompt_base": "A close-up portrait photograph of a woman in her thirties, front view, head and shoulders, an embarrassed shy expression, a small crooked half-smile with lips closed, eyes glancing slightly down and to the side, eyebrows raised at the inner corners, head tilted slightly, cheeks lightly flushed, short dark hair, a plain grey backdrop, direct on-camera flash, neutral white balance, 85mm lens, f/5.6, razor-sharp detail, shot on medium format color film,",
       "prompt_skin": "natural skin with imperfections, redness around the nose and cheeks, uneven skin tone, a few small blemishes, enlarged pores on the nose, tiny broken capillaries on the cheeks, a small dry patch, visible pores, fine wrinkles, peach fuzz, no retouching"
+    },
+    {
+      "name": "Болезненная кожа",
+      "photo": "03-a.jpg",
+      "pos": "50% 40%",
+      "result": "Нейросеть рисует измождённое лицо: воспалённые красные глаза, отёкшие веки, тёмные круги как синяки, бледная серо-жёлтая кожа и сухие трещинки у губ.",
+      "chips": [
+        "красные воспалённые глаза",
+        "отёкшие веки",
+        "круги как синяки",
+        "серо-жёлтый подтон",
+        "сухие участки",
+        "обветренные губы"
+      ],
+      "prompt_base": "A close-up portrait photograph of a woman in her thirties, front view, head and shoulders, an exhausted apathetic expression, heavy half-closed eyelids, eyes with a dull unfocused gaze, eyebrows slightly drawn together and drooping at the outer corners, lips slightly parted and slack, the corners of the mouth pulled down, short dark hair, a plain grey backdrop, direct on-camera flash, neutral white balance, 85mm lens, f/5.6, razor-sharp detail, shot on medium format color film,",
+      "prompt_skin": "irritated bloodshot eyes with red inflamed rims, swollen puffy eyelids, tiny red veins across the whites of the eyes, watery glistening eyes with tears pooling along the lower lid, deep dark purple-blue shadows under the eyes like bruises, sunken hollows beneath the eyes, pale sickly skin with a grey-yellow undertone, dull matte surface, faint bluish veins at the temples, dry flaky patches at the corners of the mouth, chapped pale lips, visible pores, fine wrinkles, peach fuzz"
     }
   ]
 }
