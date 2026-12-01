@@ -24,8 +24,8 @@
     {
       "name": "Холодная кожа после мороза",
       "photo": "05-a.jpg",
-      "prompt_base": "[промпт: общая основа кадра]",
-      "prompt_skin": "[промпт: часть про кожу после мороза]"
+      "prompt_base": "A portrait photograph of a woman in her thirties, front view, a medium shot from the top of the head to the chest with some space around, wearing a fur ushanka hat with the ear flaps down, tiny frost crystals on the fur, a shivering expression, eyes squinting against the cold, eyebrows drawn together, lips tightly pressed and slightly trembling, jaw clenched, nostrils slightly flared, a stark white seamless backdrop blown out by a bright spotlight, direct on-camera flash, neutral white balance, 85mm lens, f/5.6, razor-sharp detail, shot on medium format color film,",
+      "prompt_skin": "skin after frost, natural matte skin without any shine, vivid red windburned cheeks and nose, pale lips with a bluish tint, tiny frost crystals on the eyelashes, eyebrows and fine facial hair, goosebump-like texture, visible pores, fine wrinkles, peach fuzz"
     },
     {
       "name": "Возрастная кожа",
