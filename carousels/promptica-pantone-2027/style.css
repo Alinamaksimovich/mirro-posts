@@ -4,6 +4,7 @@
 @font-face { font-family:'Vela'; src:url('../../assets/fonts/VelaSans-Light.ttf'); font-weight:300; }
 @font-face { font-family:'Vela'; src:url('../../assets/fonts/VelaSans-Regular.ttf'); font-weight:400; }
 @font-face { font-family:'Vela'; src:url('../../assets/fonts/VelaSans-Medium.ttf'); font-weight:500; }
+@font-face { font-family:'HN Black Ext'; src:url('../../assets/fonts/HelveticaNeue-BlackExtObl.otf'); }
 @font-face { font-family:'Helios Ext'; src:url('../../assets/fonts/HeliosExtC.ttf'); }
 @font-face { font-family:'Playfair'; src:url('../../assets/fonts/PlayfairDisplay-Italic.ttf'); font-style:italic; font-weight:400 900; }
 :root { --black:#0D0D0D; --red:#930400; --cream:#fff7e6; --m:86px; }

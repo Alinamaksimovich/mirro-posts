@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Цвета 2027 — 03</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="slide ">
+    <div class="abs" style="left:0;top:0;width:1080px;height:675px;overflow:hidden"><img src="img/03-a.jpg" alt="" style="width:100%;height:100%;object-fit:cover;object-position:50% 36%;display:block" onerror="this.remove()"></div>
+    <div class="abs" data-fit="908" style="left:86px;top:165px;color:#fff;font-family:'HN Black Ext';text-transform:uppercase;line-height:1;white-space:nowrap;transform:scaleY(1.45);transform-origin:0 0;letter-spacing:-0.02em"><div>Rosy</div><div>Future</div></div>
+    <div class="abs mrow" style="left:86px;top:730px;width:908px"><span>15-1910 TCX</span><span>Pantone · SS 2027</span></div>
+    <div class="abs" style="left:86px;top:810px;width:908px;font-size:32px;line-height:1.35"><b style="font-weight:500">Rosy Future</b> — «розовое будущее». Светлый, оптимистичный розовый: мягкий, но не детский.</div>
+    <div class="abs" style="left:86px;top:990px;width:908px;font-size:25px;line-height:1.4;opacity:.8">Как использовать: в одежде и макияже он хорошо сочетается с белым и серым, в паре с бирюзой выглядит свежо. В упаковке и рекламе даёт тепло без яркости.</div>
+    <div class="abs" style="left:86px;top:1160px;width:908px;font-size:25px;line-height:1.4"><span style="font-family:'Playfair';font-style:italic;color:#930400;font-size:26px">Из истории:</span> в 2016 году Pantone впервые выбрал цветом года сразу два оттенка — розовый Rose Quartz и голубой Serenity.</div>
+    <div class="hd"><img src="../../assets/logo_cream.png" alt="promptica"></div>
+    <div class="mt" style="color:#fff">цвета 2027<br>03 / 08</div>
+    <svg class="grain"><filter id="g"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="3" seed="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter><rect width="100%" height="100%" filter="url(#g)"/></svg>
+  </div>
+<script>
+Promise.all([document.fonts.load("500 100px 'Vela'"), document.fonts.load("italic 30px 'Playfair'"), document.fonts.load("20px 'Helios Ext'"), document.fonts.load("900 100px 'HN Black Ext'"), document.fonts.ready]).then(() => {
+  document.querySelectorAll('[data-fit]').forEach(el => { el.style.fontSize = '100px'; el.style.fontSize = (100 * parseFloat(el.dataset.fit) / el.getBoundingClientRect().width) + 'px'; });
+  const ctx = document.createElement('canvas').getContext('2d');
+  document.querySelectorAll('[data-fit]').forEach(el => { const cs = getComputedStyle(el); ctx.font = cs.fontWeight + ' ' + cs.fontSize + ' ' + cs.fontFamily; const m = ctx.measureText((el.textContent.trim()[0] || 'A')); el.style.marginLeft = m.actualBoundingBoxLeft + 'px'; });
+});
+</script>
+</body>
+</html>

@@ -3,7 +3,7 @@ import os
 here = os.path.dirname(os.path.abspath(__file__)); os.chdir(here)
 TOTAL = 8
 FIT = '''<script>
-Promise.all([document.fonts.load("500 100px 'Vela'"), document.fonts.load("italic 30px 'Playfair'"), document.fonts.load("20px 'Helios Ext'"), document.fonts.ready]).then(() => {
+Promise.all([document.fonts.load("500 100px 'Vela'"), document.fonts.load("italic 30px 'Playfair'"), document.fonts.load("20px 'Helios Ext'"), document.fonts.load("900 100px 'HN Black Ext'"), document.fonts.ready]).then(() => {
   document.querySelectorAll('[data-fit]').forEach(el => { el.style.fontSize = '100px'; el.style.fontSize = (100 * parseFloat(el.dataset.fit) / el.getBoundingClientRect().width) + 'px'; });
   const ctx = document.createElement('canvas').getContext('2d');
   document.querySelectorAll('[data-fit]').forEach(el => { const cs = getComputedStyle(el); ctx.font = cs.fontWeight + ' ' + cs.fontSize + ' ' + cs.fontFamily; const m = ctx.measureText((el.textContent.trim()[0] || 'A')); el.style.marginLeft = m.actualBoundingBoxLeft + 'px'; });
@@ -35,6 +35,13 @@ def ph(x, y, w, h, hint, fn, pos='50% 50%'):
 page(1, f'''{ph(0,675,1080,675,'картинка','01-a.jpg')}
     <div class="abs thin" data-fit="908" style="left:86px;top:190px;line-height:.98;font-weight:500">Трендовые<br>цвета <span style="color:#5FBDC4">2027</span></div>
     <div class="abs mrow" style="left:86px;top:590px;width:908px"><span>по версии Pantone</span><span>листай →</span></div>''')
+# 3 — Rosy Future (первая половина: фото с вытянутыми буквами, вторая: белая с текстом)
+page(3, f'''    <div class="abs" style="left:0;top:0;width:1080px;height:675px;overflow:hidden"><img src="img/03-a.jpg" alt="" style="width:100%;height:100%;object-fit:cover;object-position:50% 36%;display:block" onerror="this.remove()"></div>
+    <div class="abs" data-fit="908" style="left:86px;top:165px;color:#fff;font-family:'HN Black Ext';text-transform:uppercase;line-height:1;white-space:nowrap;transform:scaleY(1.45);transform-origin:0 0;letter-spacing:-0.02em"><div>Rosy</div><div>Future</div></div>
+    <div class="abs mrow" style="left:86px;top:730px;width:908px"><span>15-1910 TCX</span><span>Pantone · SS 2027</span></div>
+    <div class="abs" style="left:86px;top:810px;width:908px;font-size:32px;line-height:1.35"><b style="font-weight:500">Rosy Future</b> — «розовое будущее». Светлый, оптимистичный розовый: мягкий, но не детский.</div>
+    <div class="abs" style="left:86px;top:990px;width:908px;font-size:25px;line-height:1.4;opacity:.8">Как использовать: в одежде и макияже он хорошо сочетается с белым и серым, в паре с бирюзой выглядит свежо. В упаковке и рекламе даёт тепло без яркости.</div>
+    <div class="abs" style="left:86px;top:1160px;width:908px;font-size:25px;line-height:1.4"><span style="font-family:'Playfair';font-style:italic;color:#930400;font-size:26px">Из истории:</span> в 2016 году Pantone впервые выбрал цветом года сразу два оттенка — розовый Rose Quartz и голубой Serenity.</div>''', '', logo='logo_cream.png', col=' style="color:#fff"')
 # 2 — цвет года: карточка Pantone на весь слайд (3:4), внутри фото
 page(2, f'''    <div class="abs" style="left:34px;top:0;width:1012px;height:1350px;background:#fff;">
       <div style="position:absolute;left:54px;top:150px;right:54px;height:840px;background:#cfe6e6;overflow:hidden"><img src="img/02-b.jpg" alt="" style="width:100%;height:100%;object-fit:cover;display:block" onerror="this.remove()"></div>
