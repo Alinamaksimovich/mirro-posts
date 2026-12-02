@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Цвета 2027 — 04</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="slide ">
+    <div class="abs" style="left:0;top:0;width:1080px;height:1350px"><img src="img/04-a.jpg" alt="" style="width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block" onerror="this.remove()"></div>
+    <div class="abs" style="left:86px;top:900px;width:908px;height:380px;background:#fff;box-shadow:0 24px 60px rgba(13,13,13,.25)">
+      <div style="position:absolute;left:36px;right:36px;top:30px;display:flex;justify-content:space-between;font-size:18px;letter-spacing:.03em"><span>PANTONE® 12-0435 TCX</span><span style="opacity:.7">SS 2027</span></div>
+      <div style="position:absolute;left:36px;top:70px;font-family:'Vela';font-weight:500;font-size:68px;letter-spacing:-0.02em;line-height:1.1">Daiquiri Green</div>
+      <div style="position:absolute;left:36px;right:36px;top:166px;font-size:23px;line-height:1.4">Светлый свежий зелёный — цвет лаймового коктейля. Хорошо живёт рядом с белым, кремовым и розовым.</div>
+      <div style="position:absolute;left:36px;right:36px;top:270px;font-size:21px;line-height:1.4"><span style="font-family:'Playfair';font-style:italic;color:#930400;font-size:24px">Откуда имя:</span> по легенде, коктейль дайкири около 1900 года придумал инженер Дженнингс Кокс на Кубе, у рудника Дайкири.</div>
+    </div>
+    <div class="hd"><img src="../../assets/logo_black.png" alt="promptica"></div>
+    <div class="mt">цвета 2027<br>04 / 08</div>
+    <svg class="grain"><filter id="g"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="3" seed="4" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter><rect width="100%" height="100%" filter="url(#g)"/></svg>
+  </div>
+<script>
+Promise.all([document.fonts.load("500 100px 'Vela'"), document.fonts.load("italic 30px 'Playfair'"), document.fonts.load("20px 'Helios Ext'"), document.fonts.load("900 100px 'HN Black Ext'"), document.fonts.ready]).then(() => {
+  document.querySelectorAll('[data-fit]').forEach(el => { el.style.fontSize = '100px'; el.style.fontSize = (100 * parseFloat(el.dataset.fit) / el.getBoundingClientRect().width) + 'px'; });
+  const ctx = document.createElement('canvas').getContext('2d');
+  document.querySelectorAll('[data-fit]').forEach(el => { const cs = getComputedStyle(el); ctx.font = cs.fontWeight + ' ' + cs.fontSize + ' ' + cs.fontFamily; const m = ctx.measureText((el.textContent.trim()[0] || 'A')); el.style.marginLeft = m.actualBoundingBoxLeft + 'px'; });
+});
+</script>
+</body>
+</html>

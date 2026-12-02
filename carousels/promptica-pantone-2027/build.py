@@ -42,6 +42,13 @@ page(3, f'''    <div class="abs" style="left:0;top:0;width:1080px;height:675px;o
     <div class="abs" style="left:86px;top:810px;width:908px;font-size:32px;line-height:1.35"><b style="font-weight:500">Rosy Future</b> — «розовое будущее». Светлый, оптимистичный розовый: мягкий, но не детский.</div>
     <div class="abs" style="left:86px;top:990px;width:908px;font-size:25px;line-height:1.4;opacity:.8">Как использовать: в одежде и макияже он хорошо сочетается с белым и серым, в паре с бирюзой выглядит свежо. В упаковке и рекламе даёт тепло без яркости.</div>
     <div class="abs" style="left:86px;top:1160px;width:908px;font-size:25px;line-height:1.4"><span style="font-family:'Playfair';font-style:italic;color:#930400;font-size:26px">Из истории:</span> в 2016 году Pantone впервые выбрал цветом года сразу два оттенка — розовый Rose Quartz и голубой Serenity.</div>''', '', logo='logo_cream.png', col=' style="color:#fff"')
+page(4, f'''    <div class="abs" style="left:0;top:0;width:1080px;height:1350px"><img src="img/04-a.jpg" alt="" style="width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block" onerror="this.remove()"></div>
+    <div class="abs" style="left:86px;top:900px;width:908px;height:380px;background:#fff;box-shadow:0 24px 60px rgba(13,13,13,.25)">
+      <div style="position:absolute;left:36px;right:36px;top:30px;display:flex;justify-content:space-between;font-size:18px;letter-spacing:.03em"><span>PANTONE® 12-0435 TCX</span><span style="opacity:.7">SS 2027</span></div>
+      <div style="position:absolute;left:36px;top:70px;font-family:'Vela';font-weight:500;font-size:68px;letter-spacing:-0.02em;line-height:1.1">Daiquiri Green</div>
+      <div style="position:absolute;left:36px;right:36px;top:166px;font-size:23px;line-height:1.4">Светлый свежий зелёный — цвет лаймового коктейля. Хорошо живёт рядом с белым, кремовым и розовым.</div>
+      <div style="position:absolute;left:36px;right:36px;top:270px;font-size:21px;line-height:1.4"><span style="font-family:'Playfair';font-style:italic;color:#930400;font-size:24px">Откуда имя:</span> по легенде, коктейль дайкири около 1900 года придумал инженер Дженнингс Кокс на Кубе, у рудника Дайкири.</div>
+    </div>''', '')
 # 2 — цвет года: карточка Pantone на весь слайд (3:4), внутри фото
 page(2, f'''    <div class="abs" style="left:34px;top:0;width:1012px;height:1350px;background:#fff;">
       <div style="position:absolute;left:54px;top:150px;right:54px;height:840px;background:#cfe6e6;overflow:hidden"><img src="img/02-b.jpg" alt="" style="width:100%;height:100%;object-fit:cover;display:block" onerror="this.remove()"></div>
