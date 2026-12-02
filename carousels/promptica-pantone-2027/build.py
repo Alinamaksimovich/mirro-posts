@@ -33,7 +33,7 @@ def ph(x, y, w, h, hint, fn, pos='50% 50%'):
     return f'    <div class="ph" style="left:{x}px;top:{y}px;width:{w}px;height:{h}px"><div class="hn">{hint}</div><img src="img/{fn}" alt="" style="object-position:{pos}" onerror="this.remove()"></div>'
 # 1 — белая подложка с названием сверху, картинка на нижнюю половину
 page(1, f'''{ph(0,675,1080,675,'картинка','01-a.jpg')}
-    <div class="abs thin" data-fit="908" style="left:86px;top:190px;line-height:.98;font-weight:500">Трендовые<br>цвета <span style="color:#5FBDC4">2027</span></div>
+    <div class="abs" data-fit="908" style="left:86px;top:170px;font-family:'HN Black Ext';text-transform:uppercase;line-height:1;white-space:nowrap;transform:scaleY(1.45);transform-origin:0 0;letter-spacing:-0.02em"><div>Трендовые</div><div>цвета <span style="color:#5FBDC4">2027</span></div></div>
     <div class="abs mrow" style="left:86px;top:590px;width:908px"><span>по версии Pantone</span><span>листай →</span></div>''')
 # 3 — Rosy Future (первая половина: фото с вытянутыми буквами, вторая: белая с текстом)
 page(3, f'''    <div class="abs" style="left:0;top:0;width:1080px;height:675px;overflow:hidden"><img src="img/03-a.jpg" alt="" style="width:100%;height:100%;object-fit:cover;object-position:50% 36%;display:block" onerror="this.remove()"></div>
