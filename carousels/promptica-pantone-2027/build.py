@@ -49,6 +49,10 @@ page(4, f'''    <div class="abs" style="left:0;top:0;width:1080px;height:1350px"
       <div style="position:absolute;left:86px;width:908px;top:252px;font-size:26px;line-height:1.4">Светлый свежий зелёный — цвет лаймового коктейля. Хорошо живёт рядом с белым, кремовым и розовым.</div>
       <div style="position:absolute;left:86px;width:908px;top:372px;font-size:22px;line-height:1.4"><span style="font-family:'Playfair';font-style:italic;color:#930400;font-size:27px">Откуда имя:</span> по легенде, коктейль дайкири около 1900 года придумал инженер Дженнингс Кокс на Кубе, у рудника Дайкири.</div>
     </div>''', '')
+page(6, f'''    <div class="abs" data-fit="908" style="left:86px;top:150px;font-family:'HN Black Ext';text-transform:uppercase;line-height:1;white-space:nowrap;transform:scaleY(2.0);transform-origin:0 0;letter-spacing:-0.02em;color:transparent;background-image:url(img/06-a.jpg);background-size:908px 606px;background-position:0 -205px;-webkit-background-clip:text;background-clip:text"><div>Princess</div><div>Blue</div></div>
+    <div class="abs mrow" style="left:86px;top:860px;width:908px"><span>PANTONE® 19-4150 TCX</span><span>SS 2027</span></div>
+    <div class="abs" style="left:86px;top:930px;width:908px;font-size:34px;line-height:1.3">Глубокий насыщенный синий. Не «холодный офис», а цвет-акцент: один предмет в образе или одно пятно в кадре.</div>
+    <div class="abs" style="left:86px;top:1130px;width:800px;font-size:23px;line-height:1.4;opacity:.85">Рядом с розовым Rosy Future и зелёным Daiquiri Green смотрится чище и дороже, чем в монолуке.</div>''', 'blue', logo='logo_cream.png', col=' style="color:#fff"')
 # 2 — цвет года: карточка Pantone на весь слайд (3:4), внутри фото
 page(2, f'''    <div class="abs" style="left:34px;top:0;width:1012px;height:1350px;background:#fff;">
       <div style="position:absolute;left:54px;top:150px;right:54px;height:840px;background:#cfe6e6;overflow:hidden"><img src="img/02-b.jpg" alt="" style="width:100%;height:100%;object-fit:cover;display:block" onerror="this.remove()"></div>
