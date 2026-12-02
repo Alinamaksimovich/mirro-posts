@@ -45,15 +45,15 @@ page(3, f'''    <div class="abs" style="left:0;top:0;width:1080px;height:675px;o
 page(4, f'''    <div class="abs" style="left:0;top:0;width:1080px;height:1350px"><img src="img/04-a.jpg" alt="" style="width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block" onerror="this.remove()"></div>
     <div class="abs" style="left:0;top:870px;width:1080px;height:480px;background:#fff">
       <div class="mrow" style="position:absolute;left:86px;width:908px;top:36px"><span>PANTONE® 12-0435 TCX</span><span>SS 2027</span></div>
-      <div data-fit="908" style="position:absolute;left:86px;top:78px;font-family:'Vela';font-weight:500;letter-spacing:-0.02em;line-height:1.1;white-space:nowrap">Daiquiri Green</div>
+      <div data-fit="908" style="position:absolute;left:86px;top:84px;color:#75a86e;font-family:'HN Black Ext';text-transform:uppercase;letter-spacing:-0.02em;line-height:1;white-space:nowrap;transform:scaleY(1.7);transform-origin:0 0">Daiquiri Green</div>
       <div style="position:absolute;left:86px;width:908px;top:252px;font-size:26px;line-height:1.4">Светлый свежий зелёный — цвет лаймового коктейля. Хорошо живёт рядом с белым, кремовым и розовым.</div>
       <div style="position:absolute;left:86px;width:908px;top:372px;font-size:22px;line-height:1.4"><span style="font-family:'Playfair';font-style:italic;color:#930400;font-size:27px">Откуда имя:</span> по легенде, коктейль дайкири около 1900 года придумал инженер Дженнингс Кокс на Кубе, у рудника Дайкири.</div>
     </div>''', '')
 page(6, f'''    <div class="abs" style="left:0;top:0;width:1080px;height:675px;overflow:hidden"><img src="img/06-a.jpg" alt="" style="width:100%;height:100%;object-fit:cover;object-position:50% 58%;display:block" onerror="this.remove()"></div>
-    <div class="abs" data-fit="908" style="left:86px;top:690px;color:#fff;font-family:'HN Black Ext';text-transform:uppercase;line-height:1;white-space:nowrap;transform:scaleY(1.2);transform-origin:0 0;letter-spacing:-0.02em">Blue</div>
-    <div class="abs mrow" style="left:86px;top:975px;width:908px"><span>PANTONE® 19-4150 TCX</span><span>SS 2027</span></div>
-    <div class="abs" style="left:86px;top:1030px;width:908px;font-size:30px;line-height:1.3"><b style="font-weight:500">Princess Blue.</b> Глубокий насыщенный синий. Не «холодный офис», а цвет-акцент: один предмет в образе или одно пятно в кадре.</div>
-    <div class="abs" style="left:86px;top:1200px;width:800px;font-size:23px;line-height:1.4;opacity:.85">Рядом с розовым Rosy Future и зелёным Daiquiri Green смотрится чище и дороже, чем в монолуке.</div>''', 'blue', logo='logo_black.png', col=' style="color:#0D0D0D"')
+    <div class="abs" data-fit="908" style="left:86px;top:690px;color:#0b57c4;font-family:'HN Black Ext';text-transform:uppercase;line-height:1;white-space:nowrap;transform:scaleY(1.2);transform-origin:0 0;letter-spacing:-0.02em">Blue</div>
+    <div class="abs mrow" style="left:86px;top:1005px;width:908px"><span>PANTONE® 19-4150 TCX</span><span>SS 2027</span></div>
+    <div class="abs" style="left:86px;top:1060px;width:908px;font-size:30px;line-height:1.3"><b style="font-weight:500">Princess Blue.</b> Глубокий насыщенный синий. Не «холодный офис», а цвет-акцент: один предмет в образе или одно пятно в кадре.</div>
+    <div class="abs" style="left:86px;top:1225px;width:800px;font-size:23px;line-height:1.4;opacity:.85">Рядом с розовым Rosy Future и зелёным Daiquiri Green смотрится чище и дороже, чем в монолуке.</div>''', '', logo='logo_black.png', col=' style="color:#0D0D0D"')
 page(7, f'''    <div class="abs" style="left:0;top:0;width:1080px;height:1350px"><img src="img/07-a.jpg" alt="" style="width:100%;height:100%;object-fit:cover;object-position:50% 0;display:block"></div>
     <div class="abs" style="left:86px;top:900px;width:520px;font-family:'Vela';font-weight:500;font-size:84px;letter-spacing:-0.025em;line-height:1">Дальше<br>интереснее</div>
     <div class="abs" style="left:86px;top:1090px;width:400px;font-size:26px;line-height:1.35">Подписывайтесь: разбираем тренды и AI-контент, который работает на бренд.</div>
