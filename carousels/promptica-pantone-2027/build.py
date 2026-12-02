@@ -43,16 +43,12 @@ page(3, f'''    <div class="abs" style="left:0;top:0;width:1080px;height:675px;o
     <div class="abs" style="left:86px;top:990px;width:908px;font-size:25px;line-height:1.4;opacity:.8">Как использовать: в одежде и макияже он хорошо сочетается с белым и серым, в паре с бирюзой выглядит свежо. В упаковке и рекламе даёт тепло без яркости.</div>
     <div class="abs" style="left:86px;top:1160px;width:908px;font-size:25px;line-height:1.4"><span style="font-family:'Playfair';font-style:italic;color:#930400;font-size:26px">Из истории:</span> в 2016 году Pantone впервые выбрал цветом года сразу два оттенка — розовый Rose Quartz и голубой Serenity.</div>''', '', logo='logo_cream.png', col=' style="color:#fff"')
 page(4, f'''    <div class="abs" style="left:0;top:0;width:1080px;height:1350px"><img src="img/04-a.jpg" alt="" style="width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block" onerror="this.remove()"></div>
-    <div class="abs" style="left:86px;top:900px;width:908px;height:380px;background:#fff;box-shadow:0 24px 60px rgba(13,13,13,.25)">
-      <div style="position:absolute;left:36px;right:36px;top:30px;display:flex;justify-content:space-between;font-size:18px;letter-spacing:.03em"><span>PANTONE® 12-0435 TCX</span><span style="opacity:.7">SS 2027</span></div>
-      <div style="position:absolute;left:36px;top:70px;font-family:'Vela';font-weight:500;font-size:68px;letter-spacing:-0.02em;line-height:1.1">Daiquiri Green</div>
-      <div style="position:absolute;left:36px;right:36px;top:166px;font-size:23px;line-height:1.4">Светлый свежий зелёный — цвет лаймового коктейля. Хорошо живёт рядом с белым, кремовым и розовым.</div>
-      <div style="position:absolute;left:36px;right:36px;top:270px;font-size:21px;line-height:1.4"><span style="font-family:'Playfair';font-style:italic;color:#930400;font-size:24px">Откуда имя:</span> по легенде, коктейль дайкири около 1900 года придумал инженер Дженнингс Кокс на Кубе, у рудника Дайкири.</div>
+    <div class="abs" style="left:0;top:870px;width:1080px;height:480px;background:#fff">
+      <div class="mrow" style="position:absolute;left:86px;width:908px;top:36px"><span>PANTONE® 12-0435 TCX</span><span>SS 2027</span></div>
+      <div data-fit="908" style="position:absolute;left:86px;top:78px;font-family:'Vela';font-weight:500;letter-spacing:-0.02em;line-height:1.1;white-space:nowrap">Daiquiri Green</div>
+      <div style="position:absolute;left:86px;width:908px;top:252px;font-size:26px;line-height:1.4">Светлый свежий зелёный — цвет лаймового коктейля. Хорошо живёт рядом с белым, кремовым и розовым.</div>
+      <div style="position:absolute;left:86px;width:908px;top:372px;font-size:22px;line-height:1.4"><span style="font-family:'Playfair';font-style:italic;color:#930400;font-size:27px">Откуда имя:</span> по легенде, коктейль дайкири около 1900 года придумал инженер Дженнингс Кокс на Кубе, у рудника Дайкири.</div>
     </div>''', '')
-page(5, f'''    <div class="abs" style="left:0;top:0;width:1080px;height:1350px"><img src="img/05-a.jpg" alt="" style="width:100%;height:100%;object-fit:cover;object-position:50% 0%;display:block" onerror="this.remove()"></div>
-    <div class="abs mrow" style="left:86px;top:885px;width:908px;color:#0D0D0D"><span>PANTONE® 15-3615 TCX</span><span>SS 2027</span></div>
-    <div class="abs" style="left:86px;top:930px;width:700px;font-size:27px;line-height:1.35;color:#0D0D0D">Спокойный сиреневый с холодным подтоном, цвет лавандового масла. Лучше всего живёт в мягком трикотаже, ворсе и beauty.</div>
-    <div class="abs" data-fit="908" style="left:86px;top:1100px;color:#fff;font-family:'HN Black Ext';text-transform:uppercase;line-height:1;white-space:nowrap;transform:scaleY(1.45);transform-origin:0 0;letter-spacing:-0.02em"><div>Lavender</div></div>''', '')
 # 2 — цвет года: карточка Pantone на весь слайд (3:4), внутри фото
 page(2, f'''    <div class="abs" style="left:34px;top:0;width:1012px;height:1350px;background:#fff;">
       <div style="position:absolute;left:54px;top:150px;right:54px;height:840px;background:#cfe6e6;overflow:hidden"><img src="img/02-b.jpg" alt="" style="width:100%;height:100%;object-fit:cover;display:block" onerror="this.remove()"></div>
