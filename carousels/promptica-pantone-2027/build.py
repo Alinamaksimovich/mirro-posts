@@ -33,6 +33,6 @@ def ph(x, y, w, h, hint, fn, pos='50% 50%'):
     return f'    <div class="ph" style="left:{x}px;top:{y}px;width:{w}px;height:{h}px"><div class="hn">{hint}</div><img src="img/{fn}" alt="" style="object-position:{pos}" onerror="this.remove()"></div>'
 # 1 — белая подложка с названием сверху, картинка на нижнюю половину
 page(1, f'''{ph(0,675,1080,675,'картинка','01-a.jpg')}
-    <div class="abs thin" data-fit="908" style="left:86px;top:190px;line-height:.98">Трендовые<br>цвета 2027</div>
+    <div class="abs thin" data-fit="908" style="left:86px;top:190px;line-height:.98">Трендовые<br>цвета <span style="color:#5FBDC4">2027</span></div>
     <div class="abs mrow" style="left:86px;top:590px;width:908px"><span>по версии Pantone</span><span>листай →</span></div>''')
 print('слайдов собрано: 1 из', TOTAL)
