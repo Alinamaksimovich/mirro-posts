@@ -3,7 +3,7 @@ import os
 here = os.path.dirname(os.path.abspath(__file__)); os.chdir(here)
 TOTAL = 8
 FIT = '''<script>
-Promise.all([document.fonts.load("200 100px 'Vela'"), document.fonts.load("20px 'Helios Ext'"), document.fonts.ready]).then(() => {
+Promise.all([document.fonts.load("500 100px 'Vela'"), document.fonts.load("20px 'Helios Ext'"), document.fonts.ready]).then(() => {
   document.querySelectorAll('[data-fit]').forEach(el => { el.style.fontSize = '100px'; el.style.fontSize = (100 * parseFloat(el.dataset.fit) / el.getBoundingClientRect().width) + 'px'; });
   const ctx = document.createElement('canvas').getContext('2d');
   document.querySelectorAll('[data-fit]').forEach(el => { const cs = getComputedStyle(el); ctx.font = cs.fontWeight + ' ' + cs.fontSize + ' ' + cs.fontFamily; const m = ctx.measureText((el.textContent.trim()[0] || 'A')); el.style.marginLeft = m.actualBoundingBoxLeft + 'px'; });
@@ -33,6 +33,6 @@ def ph(x, y, w, h, hint, fn, pos='50% 50%'):
     return f'    <div class="ph" style="left:{x}px;top:{y}px;width:{w}px;height:{h}px"><div class="hn">{hint}</div><img src="img/{fn}" alt="" style="object-position:{pos}" onerror="this.remove()"></div>'
 # 1 — белая подложка с названием сверху, картинка на нижнюю половину
 page(1, f'''{ph(0,675,1080,675,'картинка','01-a.jpg')}
-    <div class="abs thin" data-fit="908" style="left:86px;top:190px;line-height:.98">Трендовые<br>цвета <span style="color:#5FBDC4">2027</span></div>
+    <div class="abs thin" data-fit="908" style="left:86px;top:190px;line-height:.98;font-weight:500">Трендовые<br>цвета <span style="color:#5FBDC4">2027</span></div>
     <div class="abs mrow" style="left:86px;top:590px;width:908px"><span>по версии Pantone</span><span>листай →</span></div>''')
 print('слайдов собрано: 1 из', TOTAL)
