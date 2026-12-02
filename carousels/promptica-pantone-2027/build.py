@@ -55,9 +55,9 @@ page(6, f'''    <div class="abs" style="left:0;top:0;width:1080px;height:675px;o
     <div class="abs" style="left:86px;top:1060px;width:908px;font-size:30px;line-height:1.3"><b style="font-weight:500">Princess Blue.</b> Глубокий насыщенный синий. Не «холодный офис», а цвет-акцент: один предмет в образе или одно пятно в кадре.</div>
     <div class="abs" style="left:86px;top:1225px;width:800px;font-size:23px;line-height:1.4;opacity:.85">Рядом с розовым Rosy Future и зелёным Daiquiri Green смотрится чище и дороже, чем в монолуке.</div>''', '', logo='logo_black.png', col=' style="color:#0D0D0D"')
 page(7, f'''    <div class="abs" style="left:0;top:0;width:1080px;height:1350px"><img src="img/07-a.jpg" alt="" style="width:100%;height:100%;object-fit:cover;object-position:50% 0;display:block"></div>
-    <div class="abs" style="left:86px;top:900px;width:520px;font-family:'Vela';font-weight:500;font-size:84px;letter-spacing:-0.025em;line-height:1">Дальше<br>интереснее</div>
-    <div class="abs" style="left:86px;top:1090px;width:400px;font-size:26px;line-height:1.35">Подписывайтесь: разбираем тренды и AI-контент, который работает на бренд.</div>
-    <div class="abs mrow" style="left:86px;top:1262px;width:400px"><span>promptica — digital agency</span></div>''', '')
+    <div class="abs" data-fit="908" style="left:86px;top:895px;font-family:'HN Black Ext';text-transform:uppercase;line-height:1;white-space:nowrap;transform:scaleY(1.12);transform-origin:0 0;letter-spacing:-0.02em"><div>Дальше</div><div>интереснее</div></div>
+    <div class="abs" style="left:86px;top:1165px;width:410px;font-size:25px;line-height:1.35">Подписывайтесь: разбираем тренды и AI-контент, который работает на бренд.</div>
+    <div class="abs mrow" style="left:86px;top:1296px;width:410px"><span>promptica — digital agency</span></div>''', '')
 # 2 — цвет года: карточка Pantone на весь слайд (3:4), внутри фото
 page(2, f'''    <div class="abs" style="left:34px;top:0;width:1012px;height:1350px;background:#fff;">
       <div style="position:absolute;left:54px;top:150px;right:54px;height:840px;background:#cfe6e6;overflow:hidden"><img src="img/02-b.jpg" alt="" style="width:100%;height:100%;object-fit:cover;display:block" onerror="this.remove()"></div>
