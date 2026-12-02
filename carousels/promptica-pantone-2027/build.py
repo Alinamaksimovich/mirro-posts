@@ -50,9 +50,9 @@ page(4, f'''    <div class="abs" style="left:0;top:0;width:1080px;height:1350px"
       <div style="position:absolute;left:36px;right:36px;top:270px;font-size:21px;line-height:1.4"><span style="font-family:'Playfair';font-style:italic;color:#930400;font-size:24px">Откуда имя:</span> по легенде, коктейль дайкири около 1900 года придумал инженер Дженнингс Кокс на Кубе, у рудника Дайкири.</div>
     </div>''', '')
 page(5, f'''    <div class="abs" style="left:0;top:0;width:1080px;height:1350px"><img src="img/05-a.jpg" alt="" style="width:100%;height:100%;object-fit:cover;object-position:50% 0%;display:block" onerror="this.remove()"></div>
-    <div class="abs mrow" style="left:86px;top:690px;width:908px;color:#0D0D0D"><span>PANTONE® 15-3615 TCX</span><span>SS 2027</span></div>
-    <div class="abs" style="left:86px;top:735px;width:700px;font-size:27px;line-height:1.35;color:#0D0D0D">Спокойный сиреневый с холодным подтоном, цвет лавандового масла. Лучше всего живёт в мягком трикотаже, ворсе и beauty.</div>
-    <div class="abs" data-fit="908" style="left:86px;top:895px;color:#fff;font-family:'HN Black Ext';text-transform:uppercase;line-height:1;white-space:nowrap;transform:scaleY(1.45);transform-origin:0 0;letter-spacing:-0.02em"><div>Lavender</div><div>Oil</div></div>''', '')
+    <div class="abs mrow" style="left:86px;top:885px;width:908px;color:#0D0D0D"><span>PANTONE® 15-3615 TCX</span><span>SS 2027</span></div>
+    <div class="abs" style="left:86px;top:930px;width:700px;font-size:27px;line-height:1.35;color:#0D0D0D">Спокойный сиреневый с холодным подтоном, цвет лавандового масла. Лучше всего живёт в мягком трикотаже, ворсе и beauty.</div>
+    <div class="abs" data-fit="908" style="left:86px;top:1100px;color:#fff;font-family:'HN Black Ext';text-transform:uppercase;line-height:1;white-space:nowrap;transform:scaleY(1.45);transform-origin:0 0;letter-spacing:-0.02em"><div>Lavender</div></div>''', '')
 # 2 — цвет года: карточка Pantone на весь слайд (3:4), внутри фото
 page(2, f'''    <div class="abs" style="left:34px;top:0;width:1012px;height:1350px;background:#fff;">
       <div style="position:absolute;left:54px;top:150px;right:54px;height:840px;background:#cfe6e6;overflow:hidden"><img src="img/02-b.jpg" alt="" style="width:100%;height:100%;object-fit:cover;display:block" onerror="this.remove()"></div>
