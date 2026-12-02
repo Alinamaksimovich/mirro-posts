@@ -54,12 +54,10 @@ page(6, f'''    <div class="abs" style="left:0;top:0;width:1080px;height:675px;o
     <div class="abs mrow" style="left:86px;top:975px;width:908px"><span>PANTONE® 19-4150 TCX</span><span>SS 2027</span></div>
     <div class="abs" style="left:86px;top:1030px;width:908px;font-size:30px;line-height:1.3"><b style="font-weight:500">Princess Blue.</b> Глубокий насыщенный синий. Не «холодный офис», а цвет-акцент: один предмет в образе или одно пятно в кадре.</div>
     <div class="abs" style="left:86px;top:1200px;width:800px;font-size:23px;line-height:1.4;opacity:.85">Рядом с розовым Rosy Future и зелёным Daiquiri Green смотрится чище и дороже, чем в монолуке.</div>''', 'blue', logo='logo_black.png', col=' style="color:#0D0D0D"')
-page(7, f'''    <div class="abs" style="left:0;top:0;width:1080px;height:1350px;background:linear-gradient(#6f8ea0,#cfdde0 50%,#f6dccb)"><img src="img/07-a.jpg" alt="" style="width:100%;height:100%;object-fit:cover;object-position:50% 0;display:block" onerror="this.remove()"></div>
-    <div class="abs" style="left:180px;top:195px;width:720px;height:960px;background:#fff">
-      <div data-fit="612" style="position:absolute;left:54px;top:330px;font-family:'Vela';font-weight:500;letter-spacing:-0.02em;line-height:1.1;white-space:nowrap">Подписывайтесь</div>
-      <div style="position:absolute;left:54px;right:54px;top:470px;font-size:32px;line-height:1.35;text-align:center">У нас много интересного и полезного про AI-контент для брендов.</div>
-      <div style="position:absolute;left:54px;right:54px;bottom:54px;font-size:20px;opacity:.7;text-align:center">→ кнопка «подписаться» в шапке профиля</div>
-    </div>''', '')
+page(7, f'''    <div class="abs" style="left:0;top:0;width:1080px;height:1350px"><img src="img/07-a.jpg" alt="" style="width:100%;height:100%;object-fit:cover;object-position:50% 0;display:block"></div>
+    <div class="abs" style="left:86px;top:900px;width:520px;font-family:'Vela';font-weight:500;font-size:84px;letter-spacing:-0.025em;line-height:1">Дальше<br>интереснее</div>
+    <div class="abs" style="left:86px;top:1090px;width:400px;font-size:26px;line-height:1.35">Подписывайтесь: разбираем тренды и AI-контент, который работает на бренд.</div>
+    <div class="abs mrow" style="left:86px;top:1262px;width:400px"><span>promptica — digital agency</span></div>''', '')
 # 2 — цвет года: карточка Pantone на весь слайд (3:4), внутри фото
 page(2, f'''    <div class="abs" style="left:34px;top:0;width:1012px;height:1350px;background:#fff;">
       <div style="position:absolute;left:54px;top:150px;right:54px;height:840px;background:#cfe6e6;overflow:hidden"><img src="img/02-b.jpg" alt="" style="width:100%;height:100%;object-fit:cover;display:block" onerror="this.remove()"></div>
