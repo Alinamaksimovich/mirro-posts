@@ -35,14 +35,13 @@ def ph(x, y, w, h, hint, fn, pos='50% 50%'):
 page(1, f'''{ph(0,675,1080,675,'картинка','01-a.jpg')}
     <div class="abs thin" data-fit="908" style="left:86px;top:190px;line-height:.98;font-weight:500">Трендовые<br>цвета <span style="color:#5FBDC4">2027</span></div>
     <div class="abs mrow" style="left:86px;top:590px;width:908px"><span>по версии Pantone</span><span>листай →</span></div>''')
-# 2 — цвет года: текст на белом + два фото вразброс
-def tile(x, y, w, h, rot, fn, z=1):
-    return f'    <div class="abs" style="left:{x}px;top:{y}px;width:{w}px;height:{h}px;transform:rotate({rot}deg);z-index:{z};box-shadow:0 18px 40px rgba(13,13,13,.28);background:#cfe6e6;overflow:hidden"><img src="img/{fn}" alt="" style="width:100%;height:100%;object-fit:cover;display:block" onerror="this.remove()"></div>'
+# 2 — цвет года: карточка-образец Pantone, внутри вместо цвета фото
 page(2, f'''    <div class="abs mrow" style="left:86px;top:170px;width:908px"><span>[цвет года 2027]</span><span>объявлен 1 декабря 2026</span></div>
-    <div class="abs it" style="left:86px;top:215px;font-size:46px;line-height:1.1">Самый трендовый цвет:</div>
-    <div class="abs thin" data-fit="908" style="left:86px;top:290px;line-height:.95;font-weight:500;color:#5FBDC4">Aqua Splash</div>
-    <div class="abs mrow" style="left:86px;top:488px;width:908px"><span>PANTONE 14-4812 TCX</span><span>сине-зелёный · водный</span></div>
-    <div class="abs" style="left:86px;top:548px;width:700px;font-size:27px;line-height:1.42">Pantone выбрал его цветом 2027 года: освежающий и бодрящий оттенок.</div>
-{tile(-90,780,440,640,-9,'02-a.jpg',1)}
-{tile(400,730,560,500,7,'02-b.jpg',2)}''')
+    <div class="abs" style="left:190px;top:240px;width:700px;height:900px;background:#fff;box-shadow:0 34px 70px rgba(13,13,13,.22), 0 2px 6px rgba(13,13,13,.12)">
+      <div style="position:absolute;left:34px;top:34px;right:34px;height:620px;background:#cfe6e6;overflow:hidden"><img src="img/02-b.jpg" alt="" style="width:100%;height:100%;object-fit:cover;display:block" onerror="this.remove()"></div>
+      <div style="position:absolute;left:34px;right:34px;top:690px;display:flex;justify-content:space-between;align-items:baseline"><span style="font-family:'Vela';font-weight:500;font-size:30px;letter-spacing:.01em">PANTONE<sup style="font-size:15px;vertical-align:14px">®</sup></span><span style="font-size:19px;opacity:.7">COLOR OF THE YEAR 2027</span></div>
+      <div style="position:absolute;left:34px;top:738px;font-size:23px;letter-spacing:.03em">14-4812 TCX</div>
+      <div style="position:absolute;left:34px;top:790px;font-family:'Vela';font-weight:500;font-size:62px;letter-spacing:-0.02em;line-height:1">Aqua Splash</div>
+    </div>
+    <div class="abs" style="left:190px;top:1182px;width:700px;font-size:25px;line-height:1.4">Самый трендовый цвет: Pantone выбрал его цветом 2027 года. Сине-зелёный, освежающий и бодрящий оттенок.</div>''', 'cream')
 print('слайдов собрано: 2 из', TOTAL)
