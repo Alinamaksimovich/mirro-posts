@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Работы декабря — 05</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="slide cream">
+        <div class="ph" style="left:0px;top:300px;width:1080px;height:720px"><div class="hn">горизонтальное фото бренда одежды</div><img src="img/e.jpg" alt="" style="object-position:50% 50%" onerror="this.remove()"></div>
+    <div class="abs mrow" style="left:86px;top:190px;width:908px"><span>[бренд женской одежды]</span><span>кадр 02 / 02</span></div>
+    <div class="abs" style="left:86px;top:1060px;width:760px;font-size:30px;line-height:1.35">Collection <span class="it" style="color:#930400;font-size:36px">Northern Tartan</span>: та же героиня, другая сцена.</div>
+    <div class="hd"><img src="../../assets/logo_black.png" alt="promptica"></div>
+    <div class="mt">примеры работ<br>05 / 08</div>
+    <svg class="grain"><filter id="g"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="3" seed="5" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter><rect width="100%" height="100%" filter="url(#g)"/></svg>
+  </div>
+<script>
+Promise.all([document.fonts.load("500 100px 'Vela'"), document.fonts.load("italic 30px 'Playfair'"), document.fonts.load("20px 'Helios Ext'"), document.fonts.load("900 100px 'HN Black Ext'"), document.fonts.ready]).then(() => {
+  document.querySelectorAll('[data-fit]').forEach(el => { el.style.fontSize = '100px'; el.style.fontSize = (100 * parseFloat(el.dataset.fit) / el.getBoundingClientRect().width) + 'px'; });
+  const ctx = document.createElement('canvas').getContext('2d');
+  document.querySelectorAll('[data-fit]').forEach(el => { const cs = getComputedStyle(el); ctx.font = cs.fontWeight + ' ' + cs.fontSize + ' ' + cs.fontFamily; const m = ctx.measureText((el.textContent.trim()[0] || 'A')); el.style.marginLeft = m.actualBoundingBoxLeft + 'px'; });
+});
+</script>
+</body>
+</html>

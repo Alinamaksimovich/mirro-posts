@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Работы декабря — 08</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="slide red">
+    <div class="abs thin" data-fit="908" style="left:86px;top:210px;line-height:1.02;font-weight:200;color:#fff7e6"><div>Как делать</div><div>такое — учим</div><div>на курсе</div></div>
+    <div class="abs it" style="left:86px;top:750px;font-size:64px;color:#fff7e6;line-height:1">«Нейросети с нуля»</div>
+    <div class="abs" style="left:86px;top:880px;width:800px;font-size:28px;line-height:1.4;color:#fff7e6">За 2 месяца вы пройдёте 5 модулей: от инструментов и основ до готовой фотосессии для бренда. Научитесь исправлять недочёты, чтобы кадр выглядел как настоящая фотография.</div>
+    <div class="abs" style="left:86px;top:1120px;width:800px;font-size:26px;line-height:1.35;color:#fff7e6">Напишите слово «курс» в комментариях, и мы пришлём подробную программу.</div>
+    <div class="abs mrow" style="left:86px;top:1250px;width:908px;color:#fff7e6;opacity:.85"><span>promptica — digital agency</span><span>→ анонс курса в профиле</span></div>
+    <div class="hd"><img src="../../assets/logo_cream.png" alt="promptica"></div>
+    <div class="mt" style="color:#fff7e6">примеры работ<br>08 / 08</div>
+    <svg class="grain"><filter id="g"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="3" seed="8" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter><rect width="100%" height="100%" filter="url(#g)"/></svg>
+  </div>
+<script>
+Promise.all([document.fonts.load("500 100px 'Vela'"), document.fonts.load("italic 30px 'Playfair'"), document.fonts.load("20px 'Helios Ext'"), document.fonts.load("900 100px 'HN Black Ext'"), document.fonts.ready]).then(() => {
+  document.querySelectorAll('[data-fit]').forEach(el => { el.style.fontSize = '100px'; el.style.fontSize = (100 * parseFloat(el.dataset.fit) / el.getBoundingClientRect().width) + 'px'; });
+  const ctx = document.createElement('canvas').getContext('2d');
+  document.querySelectorAll('[data-fit]').forEach(el => { const cs = getComputedStyle(el); ctx.font = cs.fontWeight + ' ' + cs.fontSize + ' ' + cs.fontFamily; const m = ctx.measureText((el.textContent.trim()[0] || 'A')); el.style.marginLeft = m.actualBoundingBoxLeft + 'px'; });
+});
+</script>
+</body>
+</html>
