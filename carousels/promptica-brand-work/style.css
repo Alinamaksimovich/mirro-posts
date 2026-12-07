@@ -31,3 +31,8 @@ html, body { width:1080px; height:1350px; overflow:hidden; }
 .slide.blue { background:#0b57c4; color:#fff; }
 
 .slide.black { background:#0D0D0D; color:#fff7e6; }
+
+/* HELIOS-ONLY: во всей карусели только Helios Ext */
+.slide, .slide * { font-family:'Helios Ext',sans-serif !important; font-style:normal !important; font-weight:400 !important; }
+.slide b { font-weight:400 !important; }
+.lab { font-size:16px; letter-spacing:.08em; text-transform:uppercase; opacity:.75; }
