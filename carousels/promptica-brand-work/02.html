@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Работы декабря — 02</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="slide cream">
+    <div class="abs" data-fit="600" style="left:86px;top:170px;color:#930400;font-family:'HN Black Ext';text-transform:uppercase;line-height:1;white-space:nowrap;letter-spacing:-0.02em;transform-origin:0 0;transform:scaleY(1.4)">Задача</div>
+    <div class="abs" style="left:86px;top:420px;width:330px;font-size:27px;line-height:1.4">Создать тематическую фотосессию для новогодней коллекции бренда обуви.</div>
+    <div class="ph" style="left:460px;top:330px;width:620px;height:827px"><img src="img/a.jpg" alt=""></div>
+    <div class="abs mrow" style="left:460px;top:1190px;width:534px"><span>кадр 01 / 03</span><span>AI-генерация</span></div>
+    <div class="hd"><img src="../../assets/logo_black.png" alt="promptica"></div>
+    <div class="mt">примеры работ<br>02 / 04</div>
+    <svg class="grain"><filter id="g"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="3" seed="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter><rect width="100%" height="100%" filter="url(#g)"/></svg>
+  </div>
+<script>
+Promise.all([document.fonts.load("500 100px 'Vela'"), document.fonts.load("italic 30px 'Playfair'"), document.fonts.load("20px 'Helios Ext'"), document.fonts.load("900 100px 'HN Black Ext'"), document.fonts.ready]).then(() => {
+  document.querySelectorAll('[data-fit]').forEach(el => { el.style.fontSize = '100px'; el.style.fontSize = (100 * parseFloat(el.dataset.fit) / el.getBoundingClientRect().width) + 'px'; });
+  const ctx = document.createElement('canvas').getContext('2d');
+  document.querySelectorAll('[data-fit]').forEach(el => { const cs = getComputedStyle(el); ctx.font = cs.fontWeight + ' ' + cs.fontSize + ' ' + cs.fontFamily; const m = ctx.measureText((el.textContent.trim()[0] || 'A')); el.style.marginLeft = m.actualBoundingBoxLeft + 'px'; });
+});
+</script>
+</body>
+</html>
