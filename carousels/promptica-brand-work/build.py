@@ -72,7 +72,7 @@ page(6, f'''    {ph(0,0,1080,1350,'фото бренда одежды — вер
 # 5 — бренд женской одежды, горизонтальный кадр
 page(7, f'''    {ph(0,300,1080,720,'горизонтальное фото бренда одежды','e.jpg')}
     <div class="abs mrow" style="left:86px;top:190px;width:908px"><span>бренд женской одежды</span><span>кадр 02 / 02</span></div>
-    <div class="abs" style="left:86px;top:1060px;width:760px;font-size:26px;line-height:1.4">Коллекция Northern Tartan: та же героиня, другая сцена.</div>''', 'cream')
+    <div class="abs" style="left:86px;top:1060px;width:760px;font-size:26px;line-height:1.4">Коллекция Northern Tartan: красный свитшот с мишкой, клетчатые брюки и тёплые сапоги на фоне снега и оленей. Второй ракурс серии.</div>''', 'cream')
 # 6 — ресторан итальянской кухни, главный кадр
 page(2, f'''    <div class="abs" style="left:0;top:0;width:1080px;height:1350px"><img src="img/f2.jpg" alt="" style="width:100%;height:100%;object-fit:cover;display:block"></div>
     <div class="abs" style="left:0;top:0;width:1080px;height:1350px;{SC}"></div>
