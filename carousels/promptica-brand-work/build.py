@@ -52,35 +52,35 @@ page(1, f'''    <div class="abs" data-fit="908" style="left:86px;top:190px;line-
     </div>
     <div class="abs mrow" style="left:86px;top:1250px;width:908px"><span>примеры работ · декабрь</span><span>листай →</span></div>''', 'cream')
 # 2 — бренд обуви, главный кадр
-page(2, f'''    <div class="abs" style="left:0;top:0;width:1080px;height:1350px"><img src="img/c.jpg" alt="" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+page(4, f'''    <div class="abs" style="left:0;top:0;width:1080px;height:1350px"><img src="img/c.jpg" alt="" style="width:100%;height:100%;object-fit:cover;display:block"></div>
     <div class="abs" style="left:0;top:0;width:1080px;height:1350px;{SC}"></div>
     <div class="abs mrow" style="left:86px;top:820px;width:908px;color:#fff7e6"><span>бренд обуви</span><span>кадр 01 / 03</span></div>
     <div class="abs" data-fit="908" style="left:86px;top:860px;color:#fff7e6;line-height:1.1;white-space:nowrap">Новогодняя коллекция</div>
     {info(960,[('Задача','Тематическая фотосессия для новогодней коллекции обуви.',100),('Сцены','Диван, ёлка с огнями, праздничный стол: одна пара в трёх историях.',100),('Результат','Серия кадров в едином стиле, все сгенерированы нейросетью.',100)])}''', '', logo='logo_cream.png', col=' style="color:#fff7e6"')
 # 3 — бренд обуви, два кадра
-page(3, f'''    <div class="ph" style="left:86px;top:170px;width:440px;height:587px"><img src="img/a.jpg" alt=""></div>
+page(5, f'''    <div class="ph" style="left:86px;top:170px;width:440px;height:587px"><img src="img/a.jpg" alt=""></div>
     <div class="ph" style="left:554px;top:410px;width:440px;height:587px"><img src="img/b.jpg" alt=""></div>
     <div class="abs mrow" style="left:86px;top:775px;width:440px"><span>кадр 02</span><span>диван</span></div>
     <div class="abs mrow" style="left:554px;top:1015px;width:440px"><span>кадр 03</span><span>ёлка</span></div>
     <div class="abs" style="left:86px;top:830px;width:430px;font-size:23px;line-height:1.4">Тёплый интерьерный свет и глянцевый металлик пары: товар остаётся главным в любой сцене.</div>''', 'cream')
 # 4 — бренд женской одежды (фото позже)
-page(4, f'''    {ph(0,0,1080,1350,'фото бренда одежды — вертикальное','d.jpg')}
+page(6, f'''    {ph(0,0,1080,1350,'фото бренда одежды — вертикальное','d.jpg')}
     <div class="abs" style="left:0;top:0;width:1080px;height:1350px;{SC}"></div>
     <div class="abs mrow" style="left:86px;top:820px;width:908px;color:#fff7e6"><span>бренд женской одежды</span><span>кадр 01 / 02</span></div>
     <div class="abs" data-fit="908" style="left:86px;top:860px;color:#fff7e6;line-height:1.1;white-space:nowrap">Northern Tartan</div>
     {info(960,[('Задача','Тематическая фотосессия новой коллекции женской одежды.',100),('Сцена','Снежная гора, северные олени, клетка и мягкие детали.',100),('Результат','Серия кадров в едином стиле, все сгенерированы нейросетью.',100)])}''', '', logo='logo_cream.png', col=' style="color:#fff7e6"')
 # 5 — бренд женской одежды, горизонтальный кадр
-page(5, f'''    {ph(0,300,1080,720,'горизонтальное фото бренда одежды','e.jpg')}
+page(7, f'''    {ph(0,300,1080,720,'горизонтальное фото бренда одежды','e.jpg')}
     <div class="abs mrow" style="left:86px;top:190px;width:908px"><span>бренд женской одежды</span><span>кадр 02 / 02</span></div>
     <div class="abs" style="left:86px;top:1060px;width:760px;font-size:26px;line-height:1.4">Коллекция Northern Tartan: та же героиня, другая сцена.</div>''', 'cream')
 # 6 — ресторан итальянской кухни, главный кадр
-page(6, f'''    <div class="abs" style="left:0;top:0;width:1080px;height:1350px"><img src="img/f2.jpg" alt="" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+page(2, f'''    <div class="abs" style="left:0;top:0;width:1080px;height:1350px"><img src="img/f2.jpg" alt="" style="width:100%;height:100%;object-fit:cover;display:block"></div>
     <div class="abs" style="left:0;top:0;width:1080px;height:1350px;{SC}"></div>
     <div class="abs mrow" style="left:86px;top:820px;width:908px;color:#fff7e6"><span>ресторан итальянской кухни</span><span>кадр 01 / 03</span></div>
     <div class="abs" data-fit="908" style="left:86px;top:860px;color:#fff7e6;line-height:1.1;white-space:nowrap">Food fashion съёмка</div>
     {info(960,[('Задача','Постановочная съёмка блюд в стиле food fashion для ресторана итальянской кухни.',100),('Детали','Живое действие в кадре: рука с пармезаном, соус, крошки какао.',100),('Результат','Единый стиль серии: белая тарелка с розами и тёплый свет.',100)])}''', '', logo='logo_cream.png', col=' style="color:#fff7e6"')
 # 7 — ресторан итальянской кухни, два блюда
-page(7, f'''    <div class="ph" style="left:86px;top:170px;width:440px;height:587px"><img src="img/f1.jpg" alt=""></div>
+page(3, f'''    <div class="ph" style="left:86px;top:170px;width:440px;height:587px"><img src="img/f1.jpg" alt=""></div>
     <div class="ph" style="left:554px;top:410px;width:440px;height:587px"><img src="img/f3.jpg" alt=""></div>
     <div class="abs mrow" style="left:86px;top:775px;width:440px"><span>кадр 02</span><span>тирамису</span></div>
     <div class="abs mrow" style="left:554px;top:1015px;width:440px"><span>кадр 03</span><span>запечённые овощи</span></div>
