@@ -50,7 +50,7 @@ page(1, f'''    <div class="abs" data-fit="908" style="left:86px;top:190px;line-
       <div class="ph" style="position:relative;width:290px;height:387px"><img src="img/f2.jpg" alt=""></div>
       <div class="ph" style="position:relative;width:290px;height:387px"><img src="img/f3.jpg" alt=""></div>
     </div>
-    <div class="abs mrow" style="left:86px;top:1250px;width:908px"><span>примеры работ · декабрь</span><span>листай →</span></div>''', 'cream')
+    <div class="abs mrow" style="left:86px;top:1250px;width:908px"><span>примеры работ · декабрь</span><span>листай →</span></div>''', '')
 # 2 — бренд обуви, главный кадр
 page(4, f'''    <div class="abs" style="left:0;top:0;width:1080px;height:1350px"><img src="img/c.jpg" alt="" style="width:100%;height:100%;object-fit:cover;display:block"></div>
     <div class="abs" style="left:0;top:0;width:1080px;height:1350px;{SC}"></div>
@@ -62,7 +62,7 @@ page(5, f'''    <div class="ph" style="left:86px;top:170px;width:440px;height:58
     <div class="ph" style="left:554px;top:410px;width:440px;height:587px"><img src="img/b.jpg" alt=""></div>
     <div class="abs mrow" style="left:86px;top:775px;width:440px"><span>кадр 02</span><span>диван</span></div>
     <div class="abs mrow" style="left:554px;top:1015px;width:440px"><span>кадр 03</span><span>ёлка</span></div>
-    <div class="abs" style="left:86px;top:830px;width:430px;font-size:23px;line-height:1.4">Тёплый интерьерный свет и глянцевый металлик пары: товар остаётся главным в любой сцене.</div>''', 'cream')
+    <div class="abs" style="left:86px;top:830px;width:430px;font-size:23px;line-height:1.4">Тёплый интерьерный свет и глянцевый металлик пары: товар остаётся главным в любой сцене.</div>''', '')
 # 4 — бренд женской одежды (фото позже)
 page(6, f'''    {ph(0,0,1080,1350,'фото бренда одежды — вертикальное','d.jpg')}
     <div class="abs" style="left:0;top:0;width:1080px;height:1350px;{SC}"></div>
@@ -72,7 +72,7 @@ page(6, f'''    {ph(0,0,1080,1350,'фото бренда одежды — вер
 # 5 — бренд женской одежды, горизонтальный кадр
 page(7, f'''    {ph(0,300,1080,720,'горизонтальное фото бренда одежды','e.jpg')}
     <div class="abs mrow" style="left:86px;top:190px;width:908px"><span>бренд женской одежды</span><span>кадр 02 / 02</span></div>
-    <div class="abs" style="left:86px;top:1060px;width:760px;font-size:26px;line-height:1.4">Коллекция Northern Tartan: красный свитшот с мишкой, клетчатые брюки и тёплые сапоги на фоне снега и оленей. Второй ракурс серии.</div>''', 'cream')
+    <div class="abs" style="left:86px;top:1060px;width:760px;font-size:26px;line-height:1.4">Коллекция Northern Tartan: красный свитшот с мишкой, клетчатые брюки и тёплые сапоги на фоне снега и оленей. Второй ракурс серии.</div>''', '')
 # 6 — ресторан итальянской кухни, главный кадр
 page(2, f'''    <div class="abs" style="left:0;top:0;width:1080px;height:1350px"><img src="img/f2.jpg" alt="" style="width:100%;height:100%;object-fit:cover;display:block"></div>
     <div class="abs" style="left:0;top:0;width:1080px;height:1350px;{SC}"></div>
@@ -84,7 +84,7 @@ page(3, f'''    <div class="ph" style="left:86px;top:170px;width:440px;height:58
     <div class="ph" style="left:554px;top:410px;width:440px;height:587px"><img src="img/f3.jpg" alt=""></div>
     <div class="abs mrow" style="left:86px;top:775px;width:440px"><span>кадр 02</span><span>тирамису</span></div>
     <div class="abs mrow" style="left:554px;top:1015px;width:440px"><span>кадр 03</span><span>запечённые овощи</span></div>
-    <div class="abs" style="left:86px;top:830px;width:430px;font-size:23px;line-height:1.4">Текстура на первом плане: разрез тирамису с какао и овощи, запечённые в томатном соусе.</div>''', 'cream')
+    <div class="abs" style="left:86px;top:830px;width:430px;font-size:23px;line-height:1.4">Текстура на первом плане: разрез тирамису с какао и овощи, запечённые в томатном соусе.</div>''', '')
 # 8 — финал: курс
 page(8, f'''    <div class="abs thin" data-fit="908" style="left:86px;top:210px;line-height:1.02;font-weight:200;color:#fff7e6"><div>Как делать</div><div>такое — учим</div><div>на курсе</div></div>
     <div class="abs it" style="left:86px;top:750px;font-size:64px;color:#fff7e6;line-height:1">«Нейросети с нуля»</div>
