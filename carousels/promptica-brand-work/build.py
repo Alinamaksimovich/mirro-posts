@@ -78,7 +78,7 @@ page(2, f'''    <div class="abs" style="left:0;top:0;width:1080px;height:1350px"
     <div class="abs" style="left:0;top:0;width:1080px;height:1350px;{SC}"></div>
     <div class="abs mrow" style="left:86px;top:820px;width:908px;color:#fff7e6"><span>ресторан итальянской кухни</span><span>кадр 01 / 03</span></div>
     <div class="abs" data-fit="908" style="left:86px;top:860px;color:#fff7e6;line-height:1.1;white-space:nowrap">Food fashion съёмка</div>
-    {info(960,[('Задача','Постановочная съёмка блюд в стиле food fashion для ресторана итальянской кухни.',100),('Детали','Живое действие в кадре: рука с пармезаном, соус, крошки какао.',100),('Результат','Единый стиль серии: белая тарелка с розами и тёплый свет.',100)])}''', '', logo='logo_cream.png', col=' style="color:#fff7e6"')
+    {info(960,[('Задача','Постановочная съёмка блюд в стиле food fashion для ресторана итальянской кухни.',100),('Детали','Живое действие в кадре: рука посыпает пасту пармезаном, видна текстура соуса и лапши.',100),('Результат','Единый стиль серии: белая тарелка с розами и тёплый свет.',100)])}''', '', logo='logo_cream.png', col=' style="color:#fff7e6"')
 # 7 — ресторан итальянской кухни, два блюда
 page(3, f'''    <div class="ph" style="left:86px;top:170px;width:440px;height:587px"><img src="img/f1.jpg" alt=""></div>
     <div class="ph" style="left:554px;top:410px;width:440px;height:587px"><img src="img/f3.jpg" alt=""></div>
