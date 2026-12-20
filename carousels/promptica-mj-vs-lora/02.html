@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Midjourney или LoRA — 02</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="slide black">
+    <div class="ph" style="left:86px;top:170px;width:640px;height:853px"><img src="img/src.jpg" alt=""></div>
+    <div class="abs it" style="left:770px;top:170px;font-size:110px;color:#ff6b5e;line-height:1">01</div>
+    <div class="abs lab" style="left:770px;top:330px;width:224px;color:#fff7e6;">исходное фото</div>
+    <div class="abs thin" style="left:86px;top:1060px;font-size:96px;color:#fff7e6;line-height:1">Исходник</div>
+    <div class="abs" style="left:86px;top:1190px;width:760px;font-size:25px;line-height:1.4;color:#fff7e6">Обычное фото, снятое без студии. Задача для нейросети: сохранить это лицо в новых кадрах.</div>
+    <div class="hd"><img src="../../assets/logo_cream.png" alt="promptica"></div>
+    <div class="mt" style="color:#fff7e6">тест нейросетей<br>02 / 05</div>
+    <svg class="grain"><filter id="g"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="3" seed="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter><rect width="100%" height="100%" filter="url(#g)"/></svg>
+  </div>
+<script>
+Promise.all([document.fonts.load("500 100px 'Vela'"), document.fonts.load("italic 30px 'Playfair'"), document.fonts.load("20px 'Helios Ext'"), document.fonts.load("900 100px 'HN Black Ext'"), document.fonts.ready]).then(() => {
+  document.querySelectorAll('[data-fit]').forEach(el => { el.style.fontSize = '100px'; el.style.fontSize = (100 * parseFloat(el.dataset.fit) / el.getBoundingClientRect().width) + 'px'; });
+  const ctx = document.createElement('canvas').getContext('2d');
+  document.querySelectorAll('[data-fit]').forEach(el => { const cs = getComputedStyle(el); ctx.font = cs.fontWeight + ' ' + cs.fontSize + ' ' + cs.fontFamily; const m = ctx.measureText((el.textContent.trim()[0] || 'A')); el.style.marginLeft = m.actualBoundingBoxLeft + 'px'; });
+});
+</script>
+</body>
+</html>

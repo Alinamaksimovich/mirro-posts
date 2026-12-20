@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Midjourney или LoRA — 03</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="slide black">
+    <div class="abs it" style="left:86px;top:180px;font-size:110px;color:#ff6b5e;line-height:1">02</div>
+    <div class="abs thin" data-fit="640" style="left:330px;top:215px;color:#fff7e6;line-height:1">Midjourney</div>
+    <div class="ph" style="left:86px;top:380px;width:440px;height:550px"><img src="img/m1.jpg" alt=""></div>
+    <div class="ph" style="left:554px;top:380px;width:440px;height:550px"><img src="img/m2.jpg" alt=""></div>
+    <div class="abs lab" style="left:86px;top:950px;width:200px;color:#fff7e6;">кадр 1</div><div class="abs lab" style="left:554px;top:950px;width:200px;color:#fff7e6;">кадр 2</div>
+    <div class="abs" style="left:86px;top:990px;width:420px;font-size:23px;line-height:1.4;color:#fff7e6">Нейтральный студийный портрет на светлом фоне.</div>
+    <div class="abs" style="left:554px;top:990px;width:420px;font-size:23px;line-height:1.4;color:#fff7e6">Ветер в волосах, розовые тени, глянцевая кожа.</div>
+    <div class="hd"><img src="../../assets/logo_cream.png" alt="promptica"></div>
+    <div class="mt" style="color:#fff7e6">тест нейросетей<br>03 / 05</div>
+    <svg class="grain"><filter id="g"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="3" seed="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter><rect width="100%" height="100%" filter="url(#g)"/></svg>
+  </div>
+<script>
+Promise.all([document.fonts.load("500 100px 'Vela'"), document.fonts.load("italic 30px 'Playfair'"), document.fonts.load("20px 'Helios Ext'"), document.fonts.load("900 100px 'HN Black Ext'"), document.fonts.ready]).then(() => {
+  document.querySelectorAll('[data-fit]').forEach(el => { el.style.fontSize = '100px'; el.style.fontSize = (100 * parseFloat(el.dataset.fit) / el.getBoundingClientRect().width) + 'px'; });
+  const ctx = document.createElement('canvas').getContext('2d');
+  document.querySelectorAll('[data-fit]').forEach(el => { const cs = getComputedStyle(el); ctx.font = cs.fontWeight + ' ' + cs.fontSize + ' ' + cs.fontFamily; const m = ctx.measureText((el.textContent.trim()[0] || 'A')); el.style.marginLeft = m.actualBoundingBoxLeft + 'px'; });
+});
+</script>
+</body>
+</html>
